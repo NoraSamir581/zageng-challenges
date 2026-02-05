@@ -1,0 +1,103 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  background-color: hsl(225, 100%, 94%);
+  background-image: url("assets/images/pattern-background-desktop.svg");
+  background-repeat: no-repeat;
+  background-size: contain;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.card {
+  width: 400px;
+  background-color: white;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+}
+
+.card-img-top {
+  width: 100%;
+}
+
+.card-title {
+  margin-top: 30px;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.card-text {
+  margin: 15px auto 25px;
+  width: 300px;
+  color: gray;
+}
+
+.plan {
+  background-color: hsl(225, 100%, 98%);
+  margin: 0 25px;
+  padding: 15px;
+  border-radius: 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.plan-left {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.plan-title {
+  font-weight: bold;
+}
+
+.plan-price {
+  color: gray;
+  font-size: 14px;
+}
+
+.plan a {
+  color: hsl(245, 75%, 52%);
+  font-weight: bold;
+}
+
+.plan a:hover {
+  text-decoration: none;
+  opacity: 0.8;
+}
+
+.btn {
+  margin: 25px 0 15px;
+  background-color: hsl(245, 75%, 52%);
+  color: white;
+  border: none;
+  padding: 15px 0;
+  width: 80%;
+  border-radius: 10px;
+  font-weight: bold;
+  box-shadow: 0 10px 20px rgba(56, 41, 224, 0.3);
+  cursor: pointer;
+}
+
+.btn:hover {
+  opacity: 0.9;
+}
+
+.cancel {
+  margin-bottom: 30px;
+  color: gray;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.cancel:hover {
+  color: black;
+}
